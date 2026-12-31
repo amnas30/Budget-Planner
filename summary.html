@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget Planner - View Summary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Budget Planner</h1>
+    <h2>View Summary</h2>
+
+    <p>Select the financial information you want to view.</p>
+
+    <label for="summaryType">Select Summary Type</label>
+
+    <select id="summaryType" onchange="showSummary()">
+        <option value="">Choose an option</option>
+        <option value="income">Income</option>
+        <option value="expenses">Expenses</option>
+        <option value="budget">Budget</option>
+    </select>
+
+    <div id="summaryResult" class="summary-result">
+        <p>Your financial summary will appear here.</p>
+    </div>
+
+    <button type="button" onclick="showSummary()">
+        View Summary
+    </button>
+
+</div>
+
+<script>
+function showSummary() {
+
+    const selection = document.getElementById("summaryType").value;
+    const result = document.getElementById("summaryResult");
+
+    if (selection === "income") {
+        result.innerHTML = `
+            <h3>Income Summary</h3>
+            <p>Total Income: $4,500.00</p>
+            <p>Last Income Date: 10/01/2026</p>
+        `;
+    }
+
+    else if (selection === "expenses") {
+        result.innerHTML = `
+            <h3>Expenses Summary</h3>
+            <p>Total Expenses: $2,000.00</p>
+            <p>Last Expense Date: 10/10/2026</p>
+        `;
+    }
+
+    else if (selection === "budget") {
+        result.innerHTML = `
+            <h3>Budget Summary</h3>
+            <p>Budget Amount: $3,000.00</p>
+        `;
+    }
+
+    else {
+        result.innerHTML = `
+            <p>Please select a summary type.</p>
+        `;
+    }
+}
+</script>
+
+</body>
+</html>

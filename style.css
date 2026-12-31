@@ -1,0 +1,159 @@
+
+body {
+    font-family: "Times New Roman",Times, serif;
+    background-color: #121212;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #1e1e1e;
+    padding: 35px;
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+h1 {
+    color: white;
+}
+
+h2 {
+    font-size: 20px;
+    color: #cccccc;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    color: white;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    background-color: #2d2d2d;
+    color: white;
+    border: 1px solid #555555;
+    border-radius: 5px;
+}
+
+input::placeholder {
+    color: #aaaaaa;
+}
+
+input:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+p {
+    text-align: center;
+    margin-top: 20px;
+    color: #cccccc;
+}
+
+a {
+    color: #3399ff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* View Summary Page */
+
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    background-color: #2d2d2d;
+    color: white;
+    border: 1px solid #555555;
+    border-radius: 5px;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 16px;
+}
+
+select:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+.summary-result {
+    background-color: #2d2d2d;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+    text-align: center;
+    min-height: 100px;
+}
+
+.summary-result h3 {
+    color: #3399ff;
+    margin-bottom: 15px;
+}
+
+.summary-result p {
+    color: white;
+    margin-top: 10px;
+}
+
+
+/* Homepage Main Menu */
+
+.menu-button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background-color: #007bff;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.menu-button:hover {
+    background-color: #0056b3;
+    text-decoration: none;
+}
+
+.logout-button {
+    background-color: #444444;
+    margin-top: 25px;
+}
+
+.logout-button:hover {
+    background-color: #666666;
+}
